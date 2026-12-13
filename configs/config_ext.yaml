@@ -1,0 +1,86 @@
+seed: 42
+pilot_seeds: [42]
+all_seeds: [42, 43, 44, 45, 46]
+
+paths:
+  rgb_dataset_dir: A:/datasets
+  ms_dataset_dir: A:/datasets/EuroSAT_MS
+  split_file_70_20_10: dataset/splits_70_20_10.csv
+  checkpoints_dir: A:/checkpoints_ext
+  outputs_dir: outputs_ext
+  model_cache_dir: A:/model_cache
+
+dataset:
+  train_ratio: 0.70
+  val_ratio: 0.20
+  test_ratio: 0.10
+  image_size: 224
+  classes:
+    - AnnualCrop
+    - Forest
+    - HerbaceousVegetation
+    - Highway
+    - Industrial
+    - Pasture
+    - PermanentCrop
+    - Residential
+    - River
+    - SeaLake
+
+preprocessing:
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+  rotation_degrees: 15
+  color_jitter:
+    brightness: 0.15
+    contrast: 0.15
+    saturation: 0.15
+    hue: 0.03
+
+training:
+  batch_size: 32
+  num_workers: 0
+  max_epochs: 25
+  optimizer: adamw
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  scheduler_factor: 0.5
+  scheduler_patience: 3
+  scheduler_min_lr: 0.000001
+  early_stopping_patience: 5
+  early_stopping_min_delta: 0.001
+  use_amp: true
+
+models:
+  - key: resnet50_m3
+    display_name: ResNet50-M3
+    modality: rgb
+    timm_or_torchgeo: torchvision
+    weight_id: ResNet50_Weights.IMAGENET1K_V1
+  - key: convnext_tiny
+    display_name: ConvNeXt-Tiny
+    modality: rgb
+    timm_or_torchgeo: timm
+    model_name: convnext_tiny.fb_in1k
+  - key: vit_b16
+    display_name: ViT-B/16
+    modality: rgb
+    timm_or_torchgeo: timm
+    model_name: vit_base_patch16_224.augreg_in1k
+  - key: swin_t
+    display_name: Swin-T
+    modality: rgb
+    timm_or_torchgeo: timm
+    model_name: swin_tiny_patch4_window7_224.ms_in1k
+  - key: dofa_rgb
+    display_name: DOFA-Base (RGB)
+    modality: rgb
+    timm_or_torchgeo: torchgeo
+    model_name: dofa_base_patch16_224
+    weight_id: DOFABase16_Weights.DOFA_MAE
+  - key: dofa_all13
+    display_name: DOFA-Base (All-13)
+    modality: all13
+    timm_or_torchgeo: torchgeo
+    model_name: dofa_base_patch16_224
+    weight_id: DOFABase16_Weights.DOFA_MAE

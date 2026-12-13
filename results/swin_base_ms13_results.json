@@ -1,0 +1,123 @@
+{
+  "model": {
+    "model_tag": "swin_base_ms13_in22k",
+    "total_params": 86773954,
+    "best_epoch": 15,
+    "best_val_acc_1x_pct": 99.4259,
+    "val_acc_8x_pct": 99.5,
+    "infer_ms_per_img_1x": 6.521,
+    "test_1x": {
+      "acc_pct": 99.3333,
+      "error_rate_pct": 0.6667,
+      "errors": 18,
+      "precision_macro_pct": 99.2801,
+      "recall_macro_pct": 99.3167,
+      "macro_f1_pct": 99.2972,
+      "kappa": 0.9926
+    },
+    "test_8x_tta": {
+      "acc_pct": 99.4815,
+      "error_rate_pct": 0.5185,
+      "errors": 14,
+      "precision_macro_pct": 99.4519,
+      "recall_macro_pct": 99.4633,
+      "macro_f1_pct": 99.4564,
+      "kappa": 0.9942
+    }
+  },
+  "ensembles": [
+    {
+      "name": "Equal: Swin-Base-MS13 + ConvNeXt-Tiny-ResGCN-MS13",
+      "val_acc_pct": 99.537,
+      "acc_pct": 99.5185,
+      "error_rate_pct": 0.4815,
+      "errors": 13,
+      "precision_macro_pct": 99.4621,
+      "recall_macro_pct": 99.5067,
+      "macro_f1_pct": 99.4826,
+      "kappa": 0.9946
+    },
+    {
+      "name": "Equal: Swin-Base-MS13 + ConvNeXt-Small-MS13",
+      "val_acc_pct": 99.4815,
+      "acc_pct": 99.5185,
+      "error_rate_pct": 0.4815,
+      "errors": 13,
+      "precision_macro_pct": 99.4773,
+      "recall_macro_pct": 99.5133,
+      "macro_f1_pct": 99.4936,
+      "kappa": 0.9946
+    },
+    {
+      "name": "Equal: Swin-B13 + ResGCN-13 + DOFA-13",
+      "val_acc_pct": 99.5556,
+      "acc_pct": 99.5926,
+      "error_rate_pct": 0.4074,
+      "errors": 11,
+      "precision_macro_pct": 99.5499,
+      "recall_macro_pct": 99.5833,
+      "macro_f1_pct": 99.5657,
+      "kappa": 0.9955
+    },
+    {
+      "name": "Equal: Swin-B13 + ResGCN-13 + ConvNeXt-S13",
+      "val_acc_pct": 99.4815,
+      "acc_pct": 99.4444,
+      "error_rate_pct": 0.5556,
+      "errors": 15,
+      "precision_macro_pct": 99.4052,
+      "recall_macro_pct": 99.4333,
+      "macro_f1_pct": 99.4173,
+      "kappa": 0.9938
+    },
+    {
+      "name": "Equal: Swin-B13 + ResGCN-13 + ConvNeXt-S13 + DOFA-13",
+      "val_acc_pct": 99.5185,
+      "acc_pct": 99.4074,
+      "error_rate_pct": 0.5926,
+      "errors": 16,
+      "precision_macro_pct": 99.3547,
+      "recall_macro_pct": 99.3933,
+      "macro_f1_pct": 99.3724,
+      "kappa": 0.9934
+    },
+    {
+      "name": "Equal: All-5 Diverse (SwinB13+ResGCN13+CNXS13+DOFA13+CNXT-RGB)",
+      "val_acc_pct": 99.5556,
+      "acc_pct": 99.4444,
+      "error_rate_pct": 0.5556,
+      "errors": 15,
+      "precision_macro_pct": 99.4124,
+      "recall_macro_pct": 99.4433,
+      "macro_f1_pct": 99.4257,
+      "kappa": 0.9938
+    },
+    {
+      "name": "Equal: All-6 Models (8x TTA)",
+      "val_acc_pct": 99.5741,
+      "acc_pct": 99.4815,
+      "error_rate_pct": 0.5185,
+      "errors": 14,
+      "precision_macro_pct": 99.4454,
+      "recall_macro_pct": 99.4767,
+      "macro_f1_pct": 99.4592,
+      "kappa": 0.9942
+    }
+  ],
+  "val_tuned_4family": {
+    "weights": {
+      "swin_base_ms13": 0.1,
+      "convnext_tiny_resgcn_ms13": 0.3,
+      "dofa_all13": 0.3,
+      "convnext_tiny_rgb": 0.3
+    },
+    "val_acc_pct": 99.6111,
+    "acc_pct": 99.4444,
+    "error_rate_pct": 0.5556,
+    "errors": 15,
+    "precision_macro_pct": 99.4033,
+    "recall_macro_pct": 99.4367,
+    "macro_f1_pct": 99.4178,
+    "kappa": 0.9938
+  }
+}

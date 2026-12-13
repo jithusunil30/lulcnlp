@@ -1,0 +1,7 @@
+train_mode,n_seeds,pair,rgb_errors_mean,all13_errors_mean,delta_errors
+linear_probe,1,AnnualCrop <-> PermanentCrop,16.0,11.0,-5.0
+linear_probe,1,Highway <-> River,10.0,8.0,-2.0
+linear_probe,1,Pasture <-> HerbaceousVegetation,9.0,10.0,1.0
+fine_tune,1,AnnualCrop <-> PermanentCrop,7.0,4.0,-3.0
+fine_tune,1,Highway <-> River,1.0,2.0,1.0
+fine_tune,1,Pasture <-> HerbaceousVegetation,4.0,4.0,0.0

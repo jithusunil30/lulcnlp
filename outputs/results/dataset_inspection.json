@@ -1,0 +1,25 @@
+{
+  "image_root": "C:\\Users\\jithz\\OneDrive\\Desktop\\NLP\\resnet_gnn_lulc\\dataset\\EuroSAT_RGB",
+  "total_valid_images": 27000,
+  "total_corrupted_images": 0,
+  "corrupted_files": [],
+  "num_classes": 10,
+  "class_counts": {
+    "AnnualCrop": 3000,
+    "Forest": 3000,
+    "HerbaceousVegetation": 3000,
+    "Highway": 2500,
+    "Industrial": 2500,
+    "Pasture": 2000,
+    "PermanentCrop": 2500,
+    "Residential": 3000,
+    "River": 2500,
+    "SeaLake": 3000
+  },
+  "dimension_counts": {
+    "64x64": 27000
+  },
+  "mode_counts": {
+    "RGB": 27000
+  }
+}

@@ -1,0 +1,23 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Model checkpoints (exceed GitHub 100 MB limit)
+checkpoints/**/*.pt
+checkpoints/**/*.pth
+*.pt
+*.pth
+
+# EuroSAT dataset archive and extracted images (downloaded via main.py --phase prepare)
+dataset/EuroSAT_RGB.zip
+dataset/EuroSAT_RGB/
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

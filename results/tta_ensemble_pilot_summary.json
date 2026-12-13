@@ -1,0 +1,81 @@
+{
+  "results": [
+    {
+      "model": "convnext_tiny",
+      "acc_1x_pct": 98.88888888888889,
+      "err_1x": 30,
+      "acc_8x_pct": 98.92592592592592,
+      "err_8x": 29,
+      "f1_8x_pct": 98.9013362416198
+    },
+    {
+      "model": "dofa_all13",
+      "acc_1x_pct": 98.85185185185185,
+      "err_1x": 31,
+      "acc_8x_pct": 98.85185185185185,
+      "err_8x": 31,
+      "f1_8x_pct": 98.79649586877852
+    },
+    {
+      "model": "vit_b16",
+      "acc_1x_pct": 98.59259259259258,
+      "err_1x": 38,
+      "acc_8x_pct": 98.66666666666667,
+      "err_8x": 36,
+      "f1_8x_pct": 98.61270907487703
+    },
+    {
+      "model": "swin_t",
+      "acc_1x_pct": 98.37037037037038,
+      "err_1x": 44,
+      "acc_8x_pct": 98.62962962962963,
+      "err_8x": 37,
+      "f1_8x_pct": 98.57873907453059
+    },
+    {
+      "model": "dofa_rgb",
+      "acc_1x_pct": 98.48148148148148,
+      "err_1x": 41,
+      "acc_8x_pct": 98.74074074074073,
+      "err_8x": 34,
+      "f1_8x_pct": 98.70412976151144
+    },
+    {
+      "model": "resnet50_m3",
+      "acc_1x_pct": 98.37037037037038,
+      "err_1x": 44,
+      "acc_8x_pct": 98.66666666666667,
+      "err_8x": 36,
+      "f1_8x_pct": 98.6168692188078
+    },
+    {
+      "model": "Equal: ConvNeXt + DOFA-All13 (8x TTA)",
+      "acc_8x_pct": 99.48148148148148,
+      "err_8x": 14,
+      "f1_8x_pct": 99.44749193480796
+    },
+    {
+      "model": "Equal: ConvNeXt + DOFA-All13 + ViT-B16 (8x TTA)",
+      "acc_8x_pct": 99.29629629629629,
+      "err_8x": 19,
+      "f1_8x_pct": 99.26518052932238
+    },
+    {
+      "model": "Equal: Top-4 (ConvNeXt+DOFA13+ViT+Swin, 8x TTA)",
+      "acc_8x_pct": 99.29629629629629,
+      "err_8x": 19,
+      "f1_8x_pct": 99.26681839809677
+    }
+  ],
+  "val_tuned_weights": {
+    "convnext_tiny": 0.35,
+    "dofa_all13": 0.4999999999999999,
+    "vit_b16": 0.04999999999999999,
+    "swin_t": 0.09999999999999998
+  },
+  "val_tuned_val_acc": 99.53703703703704,
+  "val_tuned_test_acc": 99.44444444444444,
+  "val_tuned_test_errors": 15,
+  "val_tuned_f1": 99.41083953542474,
+  "val_tuned_kappa": 0.9938169826875515
+}

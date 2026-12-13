@@ -1,0 +1,13 @@
+test_idx,rel_path,true_class,label,base_pair_err,num_models_crop_error
+36,AnnualCrop/AnnualCrop_1441.jpg,AnnualCrop,0,1,4
+141,AnnualCrop/AnnualCrop_2230.jpg,AnnualCrop,0,1,4
+103,AnnualCrop/AnnualCrop_1961.jpg,AnnualCrop,0,1,3
+161,AnnualCrop/AnnualCrop_2467.jpg,AnnualCrop,0,1,2
+152,AnnualCrop/AnnualCrop_238.jpg,AnnualCrop,0,0,4
+267,AnnualCrop/AnnualCrop_722.jpg,AnnualCrop,0,0,3
+1659,PermanentCrop/PermanentCrop_1481.jpg,PermanentCrop,6,1,3
+1748,PermanentCrop/PermanentCrop_2360.jpg,PermanentCrop,6,1,2
+1774,PermanentCrop/PermanentCrop_313.jpg,PermanentCrop,6,1,2
+1667,PermanentCrop/PermanentCrop_1551.jpg,PermanentCrop,6,1,1
+1614,PermanentCrop/PermanentCrop_1131.jpg,PermanentCrop,6,0,1
+1631,PermanentCrop/PermanentCrop_1311.jpg,PermanentCrop,6,0,1

@@ -1,0 +1,16 @@
+\begin{table}
+\caption{RGB vs. 13-band Sentinel-2 ablation on DOFA-Base across key confusable LULC pairs.}
+\label{tab:rgb_all13_ablation}
+\begin{tabular}{lrlrrr}
+\toprule
+train\_mode & n\_seeds & pair & rgb\_errors\_mean & all13\_errors\_mean & delta\_errors \\
+\midrule
+linear\_probe & 1 & AnnualCrop <-> PermanentCrop & 16.000000 & 11.000000 & -5.000000 \\
+linear\_probe & 1 & Highway <-> River & 10.000000 & 8.000000 & -2.000000 \\
+linear\_probe & 1 & Pasture <-> HerbaceousVegetation & 9.000000 & 10.000000 & 1.000000 \\
+fine\_tune & 1 & AnnualCrop <-> PermanentCrop & 7.000000 & 4.000000 & -3.000000 \\
+fine\_tune & 1 & Highway <-> River & 1.000000 & 2.000000 & 1.000000 \\
+fine\_tune & 1 & Pasture <-> HerbaceousVegetation & 4.000000 & 4.000000 & 0.000000 \\
+\bottomrule
+\end{tabular}
+\end{table}

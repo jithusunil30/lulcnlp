@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Comparison of baseline and proposed architectures on EuroSAT (70/20/10 split, 2,700 test images).}
+\label{tab:main_comparison}
+\begin{tabular}{lllrlllll}
+\toprule
+model & train\_mode & modality & n\_seeds & Accuracy (\%) & Macro F1 (\%) & Errors (/2700) & Trainable Params & Train Time (s) \\
+\midrule
+ConvNeXt-Tiny & fine\_tune & rgb & 1 & 98.89 & 98.87 & 30 & 27,827,818 & 3496.4 \\
+ConvNeXt-Tiny & linear\_probe & rgb & 1 & 93.48 & 93.15 & 176 & 7,690 & 6040.4 \\
+DOFA-Base (All-13) & fine\_tune & all13 & 1 & 98.85 & 98.81 & 31 & 111,168,522 & 13573.9 \\
+DOFA-Base (All-13) & linear\_probe & all13 & 1 & 94.15 & 93.91 & 158 & 9,226 & 9976.9 \\
+DOFA-Base (RGB) & fine\_tune & rgb & 1 & 98.48 & 98.43 & 41 & 111,168,522 & 11801.1 \\
+DOFA-Base (RGB) & linear\_probe & rgb & 1 & 95.30 & 95.13 & 127 & 9,226 & 6975.5 \\
+ResNet50-M3 & fine\_tune & rgb & 1 & 98.37 & 98.31 & 44 & 24,637,898 & 7870.9 \\
+ResNet50-M3 & linear\_probe & rgb & 1 & 93.59 & 93.31 & 173 & 1,182,986 & 6459.3 \\
+Swin-T & fine\_tune & rgb & 1 & 98.37 & 98.32 & 44 & 27,527,044 & 5299.8 \\
+Swin-T & linear\_probe & rgb & 1 & 94.48 & 94.24 & 149 & 7,690 & 5730.6 \\
+ViT-B/16 & fine\_tune & rgb & 1 & 98.59 & 98.56 & 38 & 85,806,346 & 8720.9 \\
+ViT-B/16 & linear\_probe & rgb & 1 & 90.70 & 90.21 & 251 & 7,690 & 6314.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

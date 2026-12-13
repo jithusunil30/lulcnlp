@@ -1,0 +1,13 @@
+{
+  "model_name": "ResNet50-GCN",
+  "best_epoch": 26,
+  "epochs_ran": 30,
+  "best_train_acc": 0.9894179894179894,
+  "best_val_acc": 0.9822222222222222,
+  "best_val_loss": 0.05461940555131914,
+  "training_time_sec": 7806.849482000005,
+  "checkpoint_path": "C:\\Users\\jithz\\OneDrive\\Desktop\\NLP\\resnet_gnn_lulc\\checkpoints\\resnet50_gcn\\best_model.pt",
+  "total_parameters": 8906698,
+  "trainable_parameters": 8876106,
+  "frozen_parameters": 30592
+}

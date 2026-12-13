@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Paired McNemar tests vs. ResNet50-M3 (fine-tune) with Holm-Bonferroni correction and 1,000-resample bootstrap 95% CIs.}
+\label{tab:statistical_tests}
+\begin{tabular}{llrlrrrrr}
+\toprule
+Model & Mode & Acc (\%) & 95\% CI & Model+ / Base- & Model- / Base+ & McNemar p & Holm p & Sig (0.05) \\
+\midrule
+ConvNeXt-Tiny & fine\_tune & 98.888889 & [98.44\%, 99.26\%] & 29.000000 & 15.000000 & 0.050016 & 0.250082 & False \\
+ConvNeXt-Tiny & linear\_probe & 93.481481 & [92.52\%, 94.41\%] & 24.000000 & 156.000000 & 0.000000 & 0.000000 & True \\
+DOFA-Base (All-13) & fine\_tune & 98.851852 & [98.41\%, 99.22\%] & 31.000000 & 18.000000 & 0.086476 & 0.345905 & False \\
+DOFA-Base (All-13) & linear\_probe & 94.148148 & [93.19\%, 95.00\%] & 22.000000 & 136.000000 & 0.000000 & 0.000000 & True \\
+DOFA-Base (RGB) & fine\_tune & 98.481481 & [98.00\%, 98.93\%] & 30.000000 & 27.000000 & 0.791082 & 1.000000 & False \\
+DOFA-Base (RGB) & linear\_probe & 95.296296 & [94.52\%, 96.04\%] & 19.000000 & 102.000000 & 0.000000 & 0.000000 & True \\
+ResNet50-M3 & fine\_tune & 98.370370 & [97.89\%, 98.82\%] & NaN & NaN & NaN & NaN & False \\
+ResNet50-M3 & linear\_probe & 93.592593 & [92.63\%, 94.48\%] & 17.000000 & 146.000000 & 0.000000 & 0.000000 & True \\
+Swin-T & fine\_tune & 98.370370 & [97.89\%, 98.81\%] & 26.000000 & 26.000000 & 0.889707 & 1.000000 & False \\
+Swin-T & linear\_probe & 94.481481 & [93.63\%, 95.37\%] & 23.000000 & 128.000000 & 0.000000 & 0.000000 & True \\
+ViT-B/16 & fine\_tune & 98.592593 & [98.15\%, 99.04\%] & 28.000000 & 22.000000 & 0.479500 & 1.000000 & False \\
+ViT-B/16 & linear\_probe & 90.703704 & [89.59\%, 91.85\%] & 21.000000 & 228.000000 & 0.000000 & 0.000000 & True \\
+\bottomrule
+\end{tabular}
+\end{table}

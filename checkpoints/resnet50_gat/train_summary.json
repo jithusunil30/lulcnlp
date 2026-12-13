@@ -1,0 +1,13 @@
+{
+  "model_name": "ResNet50-GAT",
+  "best_epoch": 17,
+  "epochs_ran": 24,
+  "best_train_acc": 0.9832804232804233,
+  "best_val_acc": 0.9846913580246913,
+  "best_val_loss": 0.051394738288205344,
+  "training_time_sec": 7042.921936799995,
+  "checkpoint_path": "C:\\Users\\jithz\\OneDrive\\Desktop\\NLP\\resnet_gnn_lulc\\checkpoints\\resnet50_gat\\best_model.pt",
+  "total_parameters": 9105866,
+  "trainable_parameters": 9075274,
+  "frozen_parameters": 30592
+}

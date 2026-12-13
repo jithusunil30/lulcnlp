@@ -1,0 +1,150 @@
+{
+  "model_key": "convnext_tiny",
+  "display_name": "ConvNeXt-Tiny",
+  "best_epoch": 25,
+  "training_accuracy": 0.9395767195767196,
+  "validation_accuracy": 0.932962962962963,
+  "test_accuracy": 0.9348148148148148,
+  "precision_macro": 0.9318045950339957,
+  "recall_macro": 0.9326666666666666,
+  "macro_f1": 0.9315463306787212,
+  "precision_weighted": 0.9359857718308161,
+  "recall_weighted": 0.9348148148148148,
+  "weighted_f1": 0.9347372248640368,
+  "cohens_kappa": 0.9274669922918415,
+  "misclassified_images": 176,
+  "test_set_size": 2700,
+  "total_parameters": 27827818,
+  "trainable_parameters": 7690,
+  "training_time_sec": 6040.431268300001,
+  "inference_time_sec": 42.75217109999903,
+  "inference_ms_per_image": 15.834137444444085,
+  "confusing_pair_errors": {
+    "AnnualCrop_vs_PermanentCrop": {
+      "AnnualCrop_as_PermanentCrop": 10,
+      "PermanentCrop_as_AnnualCrop": 5,
+      "total_pair_errors": 15
+    },
+    "Highway_vs_River": {
+      "Highway_as_River": 5,
+      "River_as_Highway": 11,
+      "total_pair_errors": 16
+    },
+    "PermanentCrop_vs_Pasture": {
+      "PermanentCrop_as_Pasture": 2,
+      "Pasture_as_PermanentCrop": 9,
+      "total_pair_errors": 11
+    }
+  },
+  "per_class_metrics": [
+    {
+      "class": "AnnualCrop",
+      "support": 300,
+      "correct": 277,
+      "misclassified": 23,
+      "accuracy": 0.9233333333333333,
+      "precision": 0.9551724137931035,
+      "recall": 0.9233333333333333,
+      "f1_score": 0.9389830508474576
+    },
+    {
+      "class": "Forest",
+      "support": 300,
+      "correct": 295,
+      "misclassified": 5,
+      "accuracy": 0.9833333333333333,
+      "precision": 0.9485530546623794,
+      "recall": 0.9833333333333333,
+      "f1_score": 0.9656301145662848
+    },
+    {
+      "class": "HerbaceousVegetation",
+      "support": 300,
+      "correct": 272,
+      "misclassified": 28,
+      "accuracy": 0.9066666666666666,
+      "precision": 0.9645390070921985,
+      "recall": 0.9066666666666666,
+      "f1_score": 0.9347079037800687
+    },
+    {
+      "class": "Highway",
+      "support": 250,
+      "correct": 225,
+      "misclassified": 25,
+      "accuracy": 0.9,
+      "precision": 0.9109311740890689,
+      "recall": 0.9,
+      "f1_score": 0.9054325955734407
+    },
+    {
+      "class": "Industrial",
+      "support": 250,
+      "correct": 248,
+      "misclassified": 2,
+      "accuracy": 0.992,
+      "precision": 0.915129151291513,
+      "recall": 0.992,
+      "f1_score": 0.9520153550863724
+    },
+    {
+      "class": "Pasture",
+      "support": 200,
+      "correct": 180,
+      "misclassified": 20,
+      "accuracy": 0.9,
+      "precision": 0.8653846153846154,
+      "recall": 0.9,
+      "f1_score": 0.8823529411764706
+    },
+    {
+      "class": "PermanentCrop",
+      "support": 250,
+      "correct": 234,
+      "misclassified": 16,
+      "accuracy": 0.936,
+      "precision": 0.8698884758364313,
+      "recall": 0.936,
+      "f1_score": 0.9017341040462428
+    },
+    {
+      "class": "Residential",
+      "support": 300,
+      "correct": 291,
+      "misclassified": 9,
+      "accuracy": 0.97,
+      "precision": 0.9603960396039604,
+      "recall": 0.97,
+      "f1_score": 0.9651741293532339
+    },
+    {
+      "class": "River",
+      "support": 250,
+      "correct": 213,
+      "misclassified": 37,
+      "accuracy": 0.852,
+      "precision": 0.9383259911894273,
+      "recall": 0.852,
+      "f1_score": 0.8930817610062893
+    },
+    {
+      "class": "SeaLake",
+      "support": 300,
+      "correct": 289,
+      "misclassified": 11,
+      "accuracy": 0.9633333333333334,
+      "precision": 0.9897260273972602,
+      "recall": 0.9633333333333334,
+      "f1_score": 0.9763513513513513
+    }
+  ],
+  "train_mode": "linear_probe",
+  "modality": "rgb",
+  "seed": 42,
+  "loaded_weights": {
+    "architecture": "convnext_tiny",
+    "tag": "fb_in1k",
+    "url": "https://dl.fbaipublicfiles.com/convnext/convnext_tiny_1k_224_ema.pth",
+    "hf_hub_id": "timm/convnext_tiny.fb_in1k"
+  }
+}

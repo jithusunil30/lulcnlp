@@ -1,0 +1,150 @@
+{
+  "model_key": "vit_b16",
+  "display_name": "ViT-B/16",
+  "best_epoch": 24,
+  "training_accuracy": 0.9496296296296296,
+  "validation_accuracy": 0.9066666666666666,
+  "test_accuracy": 0.9070370370370371,
+  "precision_macro": 0.9026262392561872,
+  "recall_macro": 0.9025333333333334,
+  "macro_f1": 0.9021265601737346,
+  "precision_weighted": 0.9074730722437623,
+  "recall_weighted": 0.9070370370370371,
+  "weighted_f1": 0.9067995484567409,
+  "cohens_kappa": 0.8965375103050288,
+  "misclassified_images": 251,
+  "test_set_size": 2700,
+  "total_parameters": 85806346,
+  "trainable_parameters": 7690,
+  "training_time_sec": 6314.889631499998,
+  "inference_time_sec": 38.80052960000103,
+  "inference_ms_per_image": 14.370566518518899,
+  "confusing_pair_errors": {
+    "AnnualCrop_vs_PermanentCrop": {
+      "AnnualCrop_as_PermanentCrop": 18,
+      "PermanentCrop_as_AnnualCrop": 2,
+      "total_pair_errors": 20
+    },
+    "Highway_vs_River": {
+      "Highway_as_River": 12,
+      "River_as_Highway": 10,
+      "total_pair_errors": 22
+    },
+    "PermanentCrop_vs_Pasture": {
+      "PermanentCrop_as_Pasture": 1,
+      "Pasture_as_PermanentCrop": 7,
+      "total_pair_errors": 8
+    }
+  },
+  "per_class_metrics": [
+    {
+      "class": "AnnualCrop",
+      "support": 300,
+      "correct": 266,
+      "misclassified": 34,
+      "accuracy": 0.8866666666666667,
+      "precision": 0.9366197183098591,
+      "recall": 0.8866666666666667,
+      "f1_score": 0.910958904109589
+    },
+    {
+      "class": "Forest",
+      "support": 300,
+      "correct": 291,
+      "misclassified": 9,
+      "accuracy": 0.97,
+      "precision": 0.9540983606557377,
+      "recall": 0.97,
+      "f1_score": 0.9619834710743802
+    },
+    {
+      "class": "HerbaceousVegetation",
+      "support": 300,
+      "correct": 271,
+      "misclassified": 29,
+      "accuracy": 0.9033333333333333,
+      "precision": 0.9093959731543624,
+      "recall": 0.9033333333333333,
+      "f1_score": 0.9063545150501672
+    },
+    {
+      "class": "Highway",
+      "support": 250,
+      "correct": 210,
+      "misclassified": 40,
+      "accuracy": 0.84,
+      "precision": 0.8823529411764706,
+      "recall": 0.84,
+      "f1_score": 0.860655737704918
+    },
+    {
+      "class": "Industrial",
+      "support": 250,
+      "correct": 233,
+      "misclassified": 17,
+      "accuracy": 0.932,
+      "precision": 0.8893129770992366,
+      "recall": 0.932,
+      "f1_score": 0.91015625
+    },
+    {
+      "class": "Pasture",
+      "support": 200,
+      "correct": 168,
+      "misclassified": 32,
+      "accuracy": 0.84,
+      "precision": 0.8235294117647058,
+      "recall": 0.84,
+      "f1_score": 0.8316831683168316
+    },
+    {
+      "class": "PermanentCrop",
+      "support": 250,
+      "correct": 224,
+      "misclassified": 26,
+      "accuracy": 0.896,
+      "precision": 0.8549618320610687,
+      "recall": 0.896,
+      "f1_score": 0.875
+    },
+    {
+      "class": "Residential",
+      "support": 300,
+      "correct": 293,
+      "misclassified": 7,
+      "accuracy": 0.9766666666666667,
+      "precision": 0.9127725856697819,
+      "recall": 0.9766666666666667,
+      "f1_score": 0.9436392914653784
+    },
+    {
+      "class": "River",
+      "support": 250,
+      "correct": 206,
+      "misclassified": 44,
+      "accuracy": 0.824,
+      "precision": 0.8803418803418803,
+      "recall": 0.824,
+      "f1_score": 0.8512396694214877
+    },
+    {
+      "class": "SeaLake",
+      "support": 300,
+      "correct": 287,
+      "misclassified": 13,
+      "accuracy": 0.9566666666666667,
+      "precision": 0.9828767123287672,
+      "recall": 0.9566666666666667,
+      "f1_score": 0.9695945945945946
+    }
+  ],
+  "train_mode": "linear_probe",
+  "modality": "rgb",
+  "seed": 42,
+  "loaded_weights": {
+    "architecture": "vit_base_patch16_224",
+    "tag": "augreg_in1k",
+    "url": "https://storage.googleapis.com/vit_models/augreg/B_16-i1k-300ep-lr_0.001-aug_strong2-wd_0.1-do_0.1-sd_0.1--imagenet2012-steps_20k-lr_0.01-res_224.npz",
+    "hf_hub_id": "timm/vit_base_patch16_224.augreg_in1k"
+  }
+}

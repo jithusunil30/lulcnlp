@@ -1,0 +1,300 @@
+{
+  "resnet50_m3__linear_probe": {
+    "model_key": "resnet50_m3",
+    "train_mode": "linear_probe",
+    "source": "torchvision",
+    "model_name": "resnet50",
+    "modality": "rgb",
+    "verification": {
+      "source": "torchvision",
+      "model_name": "resnet50",
+      "weight_tag": "ResNet50_Weights.IMAGENET1K_V1",
+      "url": "https://download.pytorch.org/models/resnet50-0676ba61.pth",
+      "verified": true
+    },
+    "loaded_weights": "https://download.pytorch.org/models/resnet50-0676ba61.pth",
+    "total_parameters": 24691018,
+    "trainable_parameters": 1182986
+  },
+  "resnet50_m3__fine_tune": {
+    "model_key": "resnet50_m3",
+    "train_mode": "fine_tune",
+    "source": "torchvision",
+    "model_name": "resnet50",
+    "modality": "rgb",
+    "verification": {
+      "source": "torchvision",
+      "model_name": "resnet50",
+      "weight_tag": "ResNet50_Weights.IMAGENET1K_V1",
+      "url": "https://download.pytorch.org/models/resnet50-0676ba61.pth",
+      "verified": true
+    },
+    "loaded_weights": "https://download.pytorch.org/models/resnet50-0676ba61.pth",
+    "total_parameters": 24691018,
+    "trainable_parameters": 24637898
+  },
+  "convnext_tiny__linear_probe": {
+    "model_key": "convnext_tiny",
+    "train_mode": "linear_probe",
+    "source": "timm",
+    "model_name": "convnext_tiny.fb_in1k",
+    "modality": "rgb",
+    "verification": {
+      "source": "timm",
+      "model_name": "convnext_tiny.fb_in1k",
+      "verified": true
+    },
+    "loaded_weights": {
+      "architecture": "convnext_tiny",
+      "tag": "fb_in1k",
+      "url": "https://dl.fbaipublicfiles.com/convnext/convnext_tiny_1k_224_ema.pth",
+      "hf_hub_id": "timm/convnext_tiny.fb_in1k"
+    },
+    "total_parameters": 27827818,
+    "trainable_parameters": 7690
+  },
+  "convnext_tiny__fine_tune": {
+    "model_key": "convnext_tiny",
+    "train_mode": "fine_tune",
+    "source": "timm",
+    "model_name": "convnext_tiny.fb_in1k",
+    "modality": "rgb",
+    "verification": {
+      "source": "timm",
+      "model_name": "convnext_tiny.fb_in1k",
+      "verified": true
+    },
+    "loaded_weights": {
+      "architecture": "convnext_tiny",
+      "tag": "fb_in1k",
+      "url": "https://dl.fbaipublicfiles.com/convnext/convnext_tiny_1k_224_ema.pth",
+      "hf_hub_id": "timm/convnext_tiny.fb_in1k"
+    },
+    "total_parameters": 27827818,
+    "trainable_parameters": 27827818
+  },
+  "vit_b16__linear_probe": {
+    "model_key": "vit_b16",
+    "train_mode": "linear_probe",
+    "source": "timm",
+    "model_name": "vit_base_patch16_224.augreg_in1k",
+    "modality": "rgb",
+    "verification": {
+      "source": "timm",
+      "model_name": "vit_base_patch16_224.augreg_in1k",
+      "verified": true
+    },
+    "loaded_weights": {
+      "architecture": "vit_base_patch16_224",
+      "tag": "augreg_in1k",
+      "url": "https://storage.googleapis.com/vit_models/augreg/B_16-i1k-300ep-lr_0.001-aug_strong2-wd_0.1-do_0.1-sd_0.1--imagenet2012-steps_20k-lr_0.01-res_224.npz",
+      "hf_hub_id": "timm/vit_base_patch16_224.augreg_in1k"
+    },
+    "total_parameters": 85806346,
+    "trainable_parameters": 7690
+  },
+  "vit_b16__fine_tune": {
+    "model_key": "vit_b16",
+    "train_mode": "fine_tune",
+    "source": "timm",
+    "model_name": "vit_base_patch16_224.augreg_in1k",
+    "modality": "rgb",
+    "verification": {
+      "source": "timm",
+      "model_name": "vit_base_patch16_224.augreg_in1k",
+      "verified": true
+    },
+    "loaded_weights": {
+      "architecture": "vit_base_patch16_224",
+      "tag": "augreg_in1k",
+      "url": "https://storage.googleapis.com/vit_models/augreg/B_16-i1k-300ep-lr_0.001-aug_strong2-wd_0.1-do_0.1-sd_0.1--imagenet2012-steps_20k-lr_0.01-res_224.npz",
+      "hf_hub_id": "timm/vit_base_patch16_224.augreg_in1k"
+    },
+    "total_parameters": 85806346,
+    "trainable_parameters": 85806346
+  },
+  "swin_t__linear_probe": {
+    "model_key": "swin_t",
+    "train_mode": "linear_probe",
+    "source": "timm",
+    "model_name": "swin_tiny_patch4_window7_224.ms_in1k",
+    "modality": "rgb",
+    "verification": {
+      "source": "timm",
+      "model_name": "swin_tiny_patch4_window7_224.ms_in1k",
+      "verified": true
+    },
+    "loaded_weights": {
+      "architecture": "swin_tiny_patch4_window7_224",
+      "tag": "ms_in1k",
+      "url": "https://github.com/SwinTransformer/storage/releases/download/v1.0.0/swin_tiny_patch4_window7_224.pth",
+      "hf_hub_id": "timm/swin_tiny_patch4_window7_224.ms_in1k"
+    },
+    "total_parameters": 27527044,
+    "trainable_parameters": 7690
+  },
+  "swin_t__fine_tune": {
+    "model_key": "swin_t",
+    "train_mode": "fine_tune",
+    "source": "timm",
+    "model_name": "swin_tiny_patch4_window7_224.ms_in1k",
+    "modality": "rgb",
+    "verification": {
+      "source": "timm",
+      "model_name": "swin_tiny_patch4_window7_224.ms_in1k",
+      "verified": true
+    },
+    "loaded_weights": {
+      "architecture": "swin_tiny_patch4_window7_224",
+      "tag": "ms_in1k",
+      "url": "https://github.com/SwinTransformer/storage/releases/download/v1.0.0/swin_tiny_patch4_window7_224.pth",
+      "hf_hub_id": "timm/swin_tiny_patch4_window7_224.ms_in1k"
+    },
+    "total_parameters": 27527044,
+    "trainable_parameters": 27527044
+  },
+  "dofa_rgb__linear_probe": {
+    "model_key": "dofa_rgb",
+    "train_mode": "linear_probe",
+    "source": "torchgeo",
+    "model_name": "dofa_base_patch16_224",
+    "modality": "rgb",
+    "verification": {
+      "source": "torchgeo",
+      "model_name": "dofa_base_patch16_224",
+      "weight_tag": "DOFABase16_Weights.DOFA_MAE",
+      "meta": {
+        "dataset": "SatlasPretrain, Five-Billion-Pixels, HySpecNet-11k",
+        "model": "dofa_base_patch16_224",
+        "publication": "https://arxiv.org/abs/2403.15356",
+        "repo": "https://github.com/zhu-xlab/DOFA",
+        "ssl_method": "mae"
+      },
+      "verified": true
+    },
+    "loaded_weights": {
+      "enum": "DOFABase16_Weights.DOFA_MAE",
+      "url": "https://hf.co/torchgeo/dofa/resolve/b8db318b64a90b9e085ec04ba8851233c5893666/dofa_base_patch16_224-a0275954.pth",
+      "wavelengths_um": [
+        0.665,
+        0.56,
+        0.49
+      ]
+    },
+    "total_parameters": 111319818,
+    "trainable_parameters": 9226
+  },
+  "dofa_rgb__fine_tune": {
+    "model_key": "dofa_rgb",
+    "train_mode": "fine_tune",
+    "source": "torchgeo",
+    "model_name": "dofa_base_patch16_224",
+    "modality": "rgb",
+    "verification": {
+      "source": "torchgeo",
+      "model_name": "dofa_base_patch16_224",
+      "weight_tag": "DOFABase16_Weights.DOFA_MAE",
+      "meta": {
+        "dataset": "SatlasPretrain, Five-Billion-Pixels, HySpecNet-11k",
+        "model": "dofa_base_patch16_224",
+        "publication": "https://arxiv.org/abs/2403.15356",
+        "repo": "https://github.com/zhu-xlab/DOFA",
+        "ssl_method": "mae"
+      },
+      "verified": true
+    },
+    "loaded_weights": {
+      "enum": "DOFABase16_Weights.DOFA_MAE",
+      "url": "https://hf.co/torchgeo/dofa/resolve/b8db318b64a90b9e085ec04ba8851233c5893666/dofa_base_patch16_224-a0275954.pth",
+      "wavelengths_um": [
+        0.665,
+        0.56,
+        0.49
+      ]
+    },
+    "total_parameters": 111319818,
+    "trainable_parameters": 111168522
+  },
+  "dofa_all13__linear_probe": {
+    "model_key": "dofa_all13",
+    "train_mode": "linear_probe",
+    "source": "torchgeo",
+    "model_name": "dofa_base_patch16_224",
+    "modality": "all13",
+    "verification": {
+      "source": "torchgeo",
+      "model_name": "dofa_base_patch16_224",
+      "weight_tag": "DOFABase16_Weights.DOFA_MAE",
+      "meta": {
+        "dataset": "SatlasPretrain, Five-Billion-Pixels, HySpecNet-11k",
+        "model": "dofa_base_patch16_224",
+        "publication": "https://arxiv.org/abs/2403.15356",
+        "repo": "https://github.com/zhu-xlab/DOFA",
+        "ssl_method": "mae"
+      },
+      "verified": true
+    },
+    "loaded_weights": {
+      "enum": "DOFABase16_Weights.DOFA_MAE",
+      "url": "https://hf.co/torchgeo/dofa/resolve/b8db318b64a90b9e085ec04ba8851233c5893666/dofa_base_patch16_224-a0275954.pth",
+      "wavelengths_um": [
+        0.443,
+        0.49,
+        0.56,
+        0.665,
+        0.705,
+        0.74,
+        0.783,
+        0.842,
+        0.945,
+        1.375,
+        1.61,
+        2.19,
+        0.865
+      ]
+    },
+    "total_parameters": 111319818,
+    "trainable_parameters": 9226
+  },
+  "dofa_all13__fine_tune": {
+    "model_key": "dofa_all13",
+    "train_mode": "fine_tune",
+    "source": "torchgeo",
+    "model_name": "dofa_base_patch16_224",
+    "modality": "all13",
+    "verification": {
+      "source": "torchgeo",
+      "model_name": "dofa_base_patch16_224",
+      "weight_tag": "DOFABase16_Weights.DOFA_MAE",
+      "meta": {
+        "dataset": "SatlasPretrain, Five-Billion-Pixels, HySpecNet-11k",
+        "model": "dofa_base_patch16_224",
+        "publication": "https://arxiv.org/abs/2403.15356",
+        "repo": "https://github.com/zhu-xlab/DOFA",
+        "ssl_method": "mae"
+      },
+      "verified": true
+    },
+    "loaded_weights": {
+      "enum": "DOFABase16_Weights.DOFA_MAE",
+      "url": "https://hf.co/torchgeo/dofa/resolve/b8db318b64a90b9e085ec04ba8851233c5893666/dofa_base_patch16_224-a0275954.pth",
+      "wavelengths_um": [
+        0.443,
+        0.49,
+        0.56,
+        0.665,
+        0.705,
+        0.74,
+        0.783,
+        0.842,
+        0.945,
+        1.375,
+        1.61,
+        2.19,
+        0.865
+      ]
+    },
+    "total_parameters": 111319818,
+    "trainable_parameters": 111168522
+  }
+}

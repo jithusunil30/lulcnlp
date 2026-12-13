@@ -1,0 +1,13 @@
+{
+  "model_name": "ResNet50",
+  "best_epoch": 22,
+  "epochs_ran": 29,
+  "best_train_acc": 0.9913227513227513,
+  "best_val_acc": 0.9846913580246913,
+  "best_val_loss": 0.053892525155097244,
+  "training_time_sec": 4296.909695300041,
+  "checkpoint_path": "C:\\Users\\jithz\\OneDrive\\Desktop\\NLP\\resnet_gnn_lulc\\checkpoints\\resnet50_baseline\\best_model.pt",
+  "total_parameters": 24691018,
+  "trainable_parameters": 24637898,
+  "frozen_parameters": 53120
+}
